@@ -1,0 +1,6 @@
+/.quarto/
+/_site/
+/.venv/
+.DS_Store
+__pycache__/
+.env
