@@ -2,9 +2,9 @@ project:
   type: website
 
 website:
-  description: "A blog built with Quarto"
-  site-url: https://your-website-url.example.com # you must change this appropriately for RSS feeds to work properly
-  title: "ai-blog"
+  title: "AI Research Notes"
+  site-url: "https://kasunnmsu.github.io/ai-blog/"  
+ 
   navbar:
     right:
       - about.qmd
